@@ -26,7 +26,7 @@
 
 ## 🚀 Who We Are
 
-Mossland began as a blockchain-based metaverse project and is now evolving into **infrastructure for the AI civilization** — agentic orchestration, Physical AI, AI media, and transparent on-chain coordination.
+Mossland began in 2018 as an AR and metaverse game studio and now builds **open infrastructure for a society living with AI** — AI governance, AI data and research services. Key policies are decided by Moss Coin (MOC) holder votes on [Agora](https://agora.moss.land), and progress is reported in [public disclosures](https://disclosure.moss.land).
 
 This GitHub organization hosts the **public, community-facing** parts of the project: code, experiments, documentation, and developer programs. Licensing varies by repository.
 
@@ -37,15 +37,15 @@ This GitHub organization hosts the **public, community-facing** parts of the pro
 ## 📂 Featured Repositories
 
 - 🤖 **Agentic Orchestration** — **[agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)**  
-  Autonomous multi-agent engine that discovers, debates, and plans micro-services. Live dashboard: [ao.moss.land](https://ao.moss.land)
+  Multi-agent engine that discovers, debates, and plans micro-services. Generation with paid models stopped on 2026-12-06; debates now run on a local model only. Dashboard: [ao.moss.land](https://ao.moss.land)
 - 📡 **AI Media & Community** — **[alpha](https://github.com/MosslandOpenDevs/alpha)**  
   Korean crypto × AI vertical media — AI briefs, RAG, and AI personas with track records. Live: [alpha.moss.land](https://alpha.moss.land)
 - 🔌 **MCP Server** — **[alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp)**  
   alpha's 12 tools exposed as MCP for Claude Desktop, Cursor, Cline, Continue, and Zed.
 - 🗣️ **AI Governance (archived)** — **[Algora](https://github.com/MosslandOpenDevs/Algora)**  
   Multi-agent swarm intelligence for DAO — an autonomous debate platform with real-time logic visualization. Archived under MIP-1 on 2026-09-02; scheduled report generation stopped on the same date. Preserved read-only, not deleted. The always-on deliberation track continues in [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator).
-- 🧪 **Agentic Assurance** — **[agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile)**  
-  A repository-level assurance standard for software substantially built or maintained by AI coding agents — intent, claims, invariants, evidence, and residual risk, checked in CI. Developed and dogfooded on our own repositories.
+- 🔗 **Verified Links** — **[links](https://github.com/MosslandOpenDevs/links)**  
+  The official registry of Mossland domains and services ([links.moss.land](https://links.moss.land)). Anything not listed there is not official; lifecycle labels on this page come from it.
 - 🏛️ **DAO Governance** — **[MossDAO](https://github.com/MosslandOpenDevs/MossDAO)**  
   Governance model, proposal process, and DAO-related materials.
 - 🌱 **Developer Support** — **[MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram)**  
@@ -53,14 +53,14 @@ This GitHub organization hosts the **public, community-facing** parts of the pro
 
 ---
 
-## 🛠️ Now Building
+## 🛠️ Projects and Status
 
 | Track | Repository | Status | Live / Docs |
 |---|---|---|---|
-| Agentic Orchestration | [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator) | Lab | [ao.moss.land](https://ao.moss.land) |
+| Agentic Orchestration | [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator) | Lab (paid generation off since 2026-12-06) | [ao.moss.land](https://ao.moss.land) |
 | AI Media & MCP | [alpha](https://github.com/MosslandOpenDevs/alpha) / [alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp) | Beta (Alpha) | [alpha.moss.land](https://alpha.moss.land) |
 | AI Governance | [Algora](https://github.com/MosslandOpenDevs/Algora) | **Archive** (MIP-1, 2026-09-02) | [algora.moss.land](https://algora.moss.land) |
-| Agentic Assurance | [agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile) | dogfooding | [Releases](https://github.com/MosslandOpenDevs/agentic-assurance-profile/releases) |
+| Verified Links | [links](https://github.com/MosslandOpenDevs/links) | Beta | [links.moss.land](https://links.moss.land) |
 | Governance OS | [bridge-2026](https://github.com/MosslandOpenDevs/bridge-2026) | Lab | [bridge.moss.land](https://bridge.moss.land/) |
 | DAO Governance | [MossDAO](https://github.com/MosslandOpenDevs/MossDAO) | Active docs | — |
 | Developer Grants | [MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram) | Open | — |
@@ -72,7 +72,7 @@ Lifecycle labels follow the [ecosystem registry](https://links.moss.land/ecosyst
 ## 🗄️ Archive & Historical Projects
 
 Earlier metaverse, hackathon, and brand-identity materials are available for historical reference; each repository documents its own maintenance status:
-**[mossverse](https://github.com/MosslandOpenDevs/mossverse)** · **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** · **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)**
+**[agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile)** (assurance profile for agent-built software, used 2026-07 to 2026-12) · **[mossverse](https://github.com/MosslandOpenDevs/mossverse)** · **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** · **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)**
 
 ---
 
