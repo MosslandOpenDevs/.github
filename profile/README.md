@@ -114,3 +114,7 @@ Email: **[contact@moss.land](mailto:contact@moss.land)**
 <div align="center">
   <sub>© MOSSLAND LTD. · Singapore · Built in public.</sub>
 </div>
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 organization overview and service updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
