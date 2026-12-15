@@ -4,7 +4,7 @@
   </a>
   <h1>Mossland Open Developers</h1>
   <p>
-    Public repositories and builder resources for Mossland; see each repository for its license.
+    Public repositories and builder resources for Mossland. See each repository for its license.
   </p>
   <p>
     <!-- opendevs-badges:start -->
@@ -26,70 +26,90 @@
 
 ## 🚀 Who We Are
 
-Mossland began in 2018 as an AR and metaverse game studio and now builds **open infrastructure for a society living with AI** — AI governance, AI data and research services. Key policies are decided by Moss Coin (MOC) holder votes on [Agora](https://agora.moss.land), and progress is reported in [public disclosures](https://disclosure.moss.land).
+Mossland began in 2018 as an AR and metaverse game studio and now builds **open infrastructure for a society living with AI** — AI governance, and AI data and research services — alongside experimental physics simulation research. Moss Coin (MOC) holders vote on governance proposals on [Agora](https://agora.moss.land/), and progress is reported in [public disclosures](https://disclosure.moss.land/).
 
-This GitHub organization hosts the **public, community-facing** parts of the project: code, experiments, documentation, and developer programs. Licensing varies by repository.
-
-> **Rule of thumb:** If it's safe to share publicly, it lives here.
+This GitHub organization hosts Mossland's public repositories, experiments, documentation, and developer programs. Licensing varies by repository; other official services operate from private source repositories under [MosslandCore](https://github.com/MosslandCore).
 
 ---
 
-## 📂 Featured Repositories
+## 🧪 Research Spotlight
 
-- 🤖 **Agentic Orchestration** — **[agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)**  
-  Multi-agent engine that discovers, debates, and plans micro-services. Generation with paid models stopped on 2026-12-06; debates now run on a local model only. Dashboard: [ao.moss.land](https://ao.moss.land)
-- 🧪 **Physical Simulation** — **[physical-sim-lab](https://github.com/MosslandOpenDevs/physical-sim-lab)**\
-  Reproducible OpenUSD physics experiments covering rigid-body contact, robot manipulation, rack cable insertion, wafer transfer, and automotive fixture fit. [Interactive heatmap and 3D simulation](https://mosslandopendevs.github.io/physical-sim-lab/) · [Browser demos](https://github.com/MosslandOpenDevs/physical-sim-lab#run-the-3d-demos) · [Cable alignment and slack comparison](https://github.com/MosslandOpenDevs/physical-sim-lab#compare-alignment-and-slack)\
-  **Building demos** · [Building self-shadow and cooling](https://mosslandopendevs.github.io/physical-sim-lab/solar/) · [HVAC and smoke-control replay](https://mosslandopendevs.github.io/physical-sim-lab/fire/) · [Vestibule door and airflow](https://mosslandopendevs.github.io/physical-sim-lab/door/) · [Overhang depth and indoor sunlight](https://mosslandopendevs.github.io/physical-sim-lab/daylight/)\
-  **Robot challenges** · [Go2 landing leaderboard](https://mosslandopendevs.github.io/physical-sim-lab/robots/landing/) · [G1 walking leaderboard](https://mosslandopendevs.github.io/physical-sim-lab/robots/g1/#leaderboard) · [FR3 obstacle reach](https://mosslandopendevs.github.io/physical-sim-lab/robots/reach/)
+### [Physical Simulation Lab](https://github.com/MosslandOpenDevs/physical-sim-lab)
 
-  <a href="https://mosslandopendevs.github.io/physical-sim-lab/robots/g1/#leaderboard"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/26315ad6f9f963d7078d4161e34c0b183eeff69a/docs/g1-walking-challenge.png" alt="G1 walking challenge replay and public leaderboard" width="540"></a>
+Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)) covering rigid-body contact, robot manipulation, rack cable insertion, wafer transfer, automotive fixture fit, and building simulations.
 
-- 📡 **AI Media & Community** — **[alpha](https://github.com/MosslandOpenDevs/alpha)**  
-  Korean crypto × AI vertical media — AI briefs, RAG, and AI personas with track records. Live: [alpha.moss.land](https://alpha.moss.land)
-- 🔌 **MCP Server** — **[alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp)**  
-  alpha's 12 tools exposed as MCP for Claude Desktop, Cursor, Cline, Continue, and Zed.
-- 🗣️ **AI Governance (archived)** — **[Algora](https://github.com/MosslandOpenDevs/Algora)**  
-  Multi-agent swarm intelligence for DAO — an autonomous debate platform with real-time logic visualization. Archived under MIP-1 on 2026-09-02; scheduled report generation stopped on the same date. Preserved read-only, not deleted. The always-on deliberation track continues in [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator).
-- 🔗 **Verified Links** — **[links](https://github.com/MosslandOpenDevs/links)**  
-  The official registry of Mossland domains and services ([links.moss.land](https://links.moss.land)). Anything not listed there is not official; lifecycle labels on this page come from it.
-- 🏛️ **DAO Governance** — **[MossDAO](https://github.com/MosslandOpenDevs/MossDAO)**  
-  Governance model, proposal process, and DAO-related materials.
-- 🌱 **Developer Support** — **[MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram)**  
-  MOC-funded grants and participation info for open-source developers.
+[Explore experiments](https://mosslandopendevs.github.io/physical-sim-lab/explore/) · [Research Report 01](https://mosslandopendevs.github.io/physical-sim-lab/reports/2026-12/?lang=en) · [Project site (interactive heatmap & 3D simulation)](https://mosslandopendevs.github.io/physical-sim-lab/) · [Run the 3D demos](https://github.com/MosslandOpenDevs/physical-sim-lab#run-the-3d-demos)
+
+<a href="https://mosslandopendevs.github.io/physical-sim-lab/robots/g1/#leaderboard"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/26315ad6f9f963d7078d4161e34c0b183eeff69a/docs/g1-walking-challenge.png" alt="G1 walking challenge replay and public leaderboard" width="540"></a>
+
+<details>
+  <summary>More demos and robot challenges</summary>
+
+- **Cable alignment** · [Cable alignment and slack comparison](https://github.com/MosslandOpenDevs/physical-sim-lab#compare-alignment-and-slack)
+- **Building demos** · [Building self-shadow and cooling](https://mosslandopendevs.github.io/physical-sim-lab/solar/) · [HVAC and smoke-control replay](https://mosslandopendevs.github.io/physical-sim-lab/fire/) · [Vestibule door and airflow](https://mosslandopendevs.github.io/physical-sim-lab/door/) · [Overhang depth and indoor sunlight](https://mosslandopendevs.github.io/physical-sim-lab/daylight/)
+- **Robot challenges** · [Go2 landing leaderboard](https://mosslandopendevs.github.io/physical-sim-lab/robots/landing/) · [G1 walking leaderboard](https://mosslandopendevs.github.io/physical-sim-lab/robots/g1/#leaderboard) · [FR3 obstacle reach](https://mosslandopendevs.github.io/physical-sim-lab/robots/reach/)
+
+</details>
+
+**Separate early experiment** *(not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json))* — **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)**: browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
 
 ---
 
 ## 🛠️ Projects and Status
 
-| Track | Repository | Status | Live / Docs |
-|---|---|---|---|
-| Agentic Orchestration | [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator) | Lab (paid generation off since 2026-12-06) | [ao.moss.land](https://ao.moss.land) |
-| AI Media & MCP | [alpha](https://github.com/MosslandOpenDevs/alpha) / [alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp) | Beta (Alpha) | [alpha.moss.land](https://alpha.moss.land) |
-| AI Governance | [Algora](https://github.com/MosslandOpenDevs/Algora) | **Archive** (MIP-1, 2026-09-02) | [algora.moss.land](https://algora.moss.land) |
-| Verified Links | [links](https://github.com/MosslandOpenDevs/links) | Beta | [links.moss.land](https://links.moss.land) |
-| Governance OS | [bridge-2026](https://github.com/MosslandOpenDevs/bridge-2026) | Lab | [bridge.moss.land](https://bridge.moss.land/) |
-| DAO Governance | [MossDAO](https://github.com/MosslandOpenDevs/MossDAO) | Active docs | — |
-| Developer Grants | [MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram) | Open | — |
+Official Mossland services with a public repository in this organization (as of 2026-12-15). Service lifecycle labels (`Beta`, `Lab`, `Archive`) follow the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) ([MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)); if this page and the registry differ, the registry prevails. For the broader directory of official domains and services — including services with private source repositories — see [links.moss.land](https://links.moss.land/). Public disclosures are hosted in [mossland/Disclosure-and-Materials](https://github.com/mossland/Disclosure-and-Materials).
+
+| Service | Service lifecycle | Public repositories |
+|---|---|---|
+| [Agora](https://agora.moss.land/) | Beta | [Agora](https://github.com/MosslandOpenDevs/Agora) *(documentation only; application source is private)* |
+| [Alpha](https://alpha.moss.land/) | Beta | [alpha](https://github.com/MosslandOpenDevs/alpha) · [alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp) |
+| [Mossverse](https://wa.moss.land/) | Beta | [mossverse-wa-map](https://github.com/MosslandOpenDevs/mossverse-wa-map) |
+| [Verified Links](https://links.moss.land/) | Beta | [links](https://github.com/MosslandOpenDevs/links) |
+| [BRIDGE](https://bridge.moss.land/) | Lab | [bridge-2026](https://github.com/MosslandOpenDevs/bridge-2026) |
+| [Governance Monitor](https://monitor.moss.land/) | Lab | [pixel-agent-lab](https://github.com/MosslandOpenDevs/pixel-agent-lab) |
+| [MOSS.AO](https://ao.moss.land/) *(see note)* | Lab | [agentic-orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator) |
+| [Physical Simulation Lab](https://mosslandopendevs.github.io/physical-sim-lab/) | Lab | [physical-sim-lab](https://github.com/MosslandOpenDevs/physical-sim-lab) |
+| [Algora](https://algora.moss.land/en) *(read-only)* | Archive | [Algora](https://github.com/MosslandOpenDevs/Algora) |
+
+- **MOSS.AO:** On 2026-12-06, [agentic-orchestrator#5102](https://github.com/MosslandOpenDevs/agentic-orchestrator/pull/5102) was merged to disable paid-model generation for debates and reviews; under this configuration, debates run on a local model only (see the [ecosystem registry](https://links.moss.land/ecosystem-registry.json) and repository for current status).
+- **Algora:** Entered the [MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1) `Archive` stage on 2026-09-02. Both the site and the GitHub repository are read-only.
 
 ---
 
-Lifecycle labels follow the [ecosystem registry](https://links.moss.land/ecosystem-registry.json). For README maintenance, see the [shared badge conventions](https://github.com/MosslandOpenDevs/.github#readme-badges).
+## 🏛️ Governance & Developer Resources
+
+Documentation and developer-program repositories listed separately from the services above:
+
+- **[MossDAO](https://github.com/MosslandOpenDevs/MossDAO)** — Governance model, proposal process, and DAO documentation.
+- **[MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram)** — Developer support program overview and documentation.
+
+---
 
 ## 🗄️ Archive & Historical Projects
 
-Earlier metaverse, hackathon, and brand-identity materials are available for historical reference; each repository documents its own maintenance status:
-**[agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile)** (assurance profile for agent-built software, used 2026-07 to 2026-12) · **[mossverse](https://github.com/MosslandOpenDevs/mossverse)** · **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** · **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)**
+`Archive` in the table above is a MIP-1 service lifecycle stage; "GitHub-archived" below means the repository is read-only on GitHub. Algora is listed in the services table above. Browse [all GitHub-archived repositories](https://github.com/orgs/MosslandOpenDevs/repositories?q=archived%3Atrue) or explore selected repositories below:
+
+**GitHub-archived**
+
+- **[agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile)** — Assurance profile for agent-built software (used 2026-07 to 2026-12).
+- **[governance-sandbox](https://github.com/MosslandOpenDevs/governance-sandbox)** — Experimental governance checklist CLI.
+- **[mossverse](https://github.com/MosslandOpenDevs/mossverse)** — Legacy repository; for Mossverse maps, see [mossverse-wa-map](https://github.com/MosslandOpenDevs/mossverse-wa-map).
+
+**Historical references (not GitHub-archived)**
+
+- **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** — Earlier hackathon and Mossverse mini-service materials.
+- **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)** — 2021 brand identity refresh materials (for current identity, see [moss.land](https://moss.land/)).
 
 ---
 
 ## 🤝 How to Contribute
 
-We welcome community contributions—code, docs, ideas, and fixes.
+We welcome community contributions — code, docs, ideas, and fixes.
 
-- Pick a repository and read its README (and CONTRIBUTING.md if available).
+- Choose a repository that accepts contributions and read its README (and `CONTRIBUTING.md`, if available).
 - Keep PRs focused: **what changed / why / how to test**.
-- Not sure where to start? Open an issue and ask.
+- For non-security questions, open an issue if the repository accepts issues.
+- Maintaining a repository README? See the [shared badge conventions](https://github.com/MosslandOpenDevs/.github#readme-badges).
 
 ---
 
@@ -106,15 +126,14 @@ Looking for something else? Visit our other official accounts:
 
 ## 🚨 Security
 
-If you believe you've found a security issue, **please do not open a public issue.**  
-Email: **[contact@moss.land](mailto:contact@moss.land)**
+If you believe you've found a security issue, **please do not open a public issue.** Email **[contact@moss.land](mailto:contact@moss.land)** privately.
 
 ---
 
 <div align="center">
-  <sub>© MOSSLAND LTD. · Singapore · Built in public.</sub>
+  <sub>© MOSSLAND LTD. · Singapore</sub>
 </div>
 
 ---
 
-Authoring: **AI-assisted · human-reviewed** (the December 2026 organization overview and service updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human review pending before publication** (the December 2026 organization profile refresh) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
