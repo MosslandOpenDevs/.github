@@ -38,9 +38,11 @@ This GitHub organization hosts Mossland's public repositories, experiments, docu
 
 Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)) covering rigid-body contact, robot manipulation, rack cable insertion, wafer transfer, automotive fixture fit, and building simulations.
 
-[Explore experiments](https://mosslandopendevs.github.io/physical-sim-lab/explore/) · [Research Report 01](https://mosslandopendevs.github.io/physical-sim-lab/reports/2026-12/?lang=en) · [Project site (interactive heatmap & 3D simulation)](https://mosslandopendevs.github.io/physical-sim-lab/) · [Run the 3D demos](https://github.com/MosslandOpenDevs/physical-sim-lab#run-the-3d-demos)
+**[Report 03 · What changes the verdict?](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/)** Go2 recovered from two more starting poses with Hip39. Which controller recovered faster when both succeeded? Select a bar to replay the landing in 3D, then compare G1 foot support and FR3 insertion loads.
 
-<a href="https://mosslandopendevs.github.io/physical-sim-lab/robots/g1/#leaderboard"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/26315ad6f9f963d7078d4161e34c0b183eeff69a/docs/g1-walking-challenge.png" alt="G1 walking challenge replay and public leaderboard" width="540"></a>
+[Explore experiments](https://mosslandopendevs.github.io/physical-sim-lab/explore/) · [3,376 conditions (CSV)](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/index.csv) · [Source data (ZIP)](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/data.zip) · [Earlier reports](https://mosslandopendevs.github.io/physical-sim-lab/reports/) · [Interactive heatmap and 3D simulation](https://mosslandopendevs.github.io/physical-sim-lab/)
+
+<a href="https://mosslandopendevs.github.io/physical-sim-lab/reports/03/"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/1bd5d5f10c2547d09b7642d6cac982bb51343332/docs/report03-en.webp" alt="Report 03 with three simulation previews and paired Go2 recovery times" width="720"></a>
 
 <details>
   <summary>More demos and robot challenges</summary>
