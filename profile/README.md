@@ -85,6 +85,7 @@ Official Mossland services with a public repository in this organization (as of 
 Documentation and developer-program repositories listed separately from the services above:
 
 - **[MossDAO](https://github.com/MosslandOpenDevs/MossDAO)** — Governance model, proposal process, and DAO documentation.
+- **[Voting Lab](https://github.com/MosslandOpenDevs/voting-lab)** — Compare DAO voting power, delegation, quorum and ranked ballots with synthetic examples or local Snapshot data.
 - **[MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram)** — Developer support program overview and documentation.
 
 ---
