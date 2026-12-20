@@ -55,6 +55,8 @@ Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [M
 
 **Separate early experiment** *(not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json))* — **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)**: browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
 
+**[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** is an interactive experiment with six cities. Follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
+
 ---
 
 ## 🛠️ Projects and Status
