@@ -53,15 +53,18 @@ Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [M
 
 </details>
 
-**Separate early experiment** *(not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json))* — **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)**: browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
+### Early experiments
 
-**[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** is an interactive experiment with six cities. Follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
+*Exploratory projects not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) (v1.1.3, checked 2026-12-23); not official Mossland services.*
+
+- **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)** — Browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
+- **[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** — Interactive experiment with six cities: follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
 
 ---
 
 ## 🛠️ Projects and Status
 
-Official Mossland services with a public repository in this organization (as of 2026-12-15). Service lifecycle labels (`Beta`, `Lab`, `Archive`) follow the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) ([MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)); if this page and the registry differ, the registry prevails. For the broader directory of official domains and services — including services with private source repositories — see [links.moss.land](https://links.moss.land/). Public disclosures are hosted in [mossland/Disclosure-and-Materials](https://github.com/mossland/Disclosure-and-Materials).
+Official Mossland services with a public repository in this organization (verified against registry v1.1.3 as of 2026-12-23). Service lifecycle labels (`Beta`, `Lab`, `Archive`) follow the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) ([MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)); if this page and the registry differ, the registry prevails. For the broader directory of official domains and services — including services with private source repositories — see [links.moss.land](https://links.moss.land/). Public disclosures are hosted in [mossland/Disclosure-and-Materials](https://github.com/mossland/Disclosure-and-Materials).
 
 | Service | Service lifecycle | Public repositories |
 |---|---|---|
@@ -85,7 +88,7 @@ Official Mossland services with a public repository in this organization (as of 
 Documentation and developer-program repositories listed separately from the services above:
 
 - **[MossDAO](https://github.com/MosslandOpenDevs/MossDAO)** — Governance model, proposal process, and DAO documentation.
-- **[Voting Lab](https://github.com/MosslandOpenDevs/voting-lab)** — Compare DAO voting power, delegation, quorum and ranked ballots with synthetic examples or local Snapshot data.
+- **[Voting Lab](https://github.com/MosslandOpenDevs/voting-lab)** — Compare DAO voting power, delegation, quorum and ranked ballots with synthetic examples or local Snapshot data. *(Governance experiment; not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) as of 2026-12-23 and not an official Mossland voting platform.)*
 - **[MosslandDeveloperSupportProgram](https://github.com/MosslandOpenDevs/MosslandDeveloperSupportProgram)** — Developer support program overview and documentation.
 
 ---
