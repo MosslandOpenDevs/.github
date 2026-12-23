@@ -38,11 +38,11 @@ This GitHub organization hosts Mossland's public repositories, experiments, docu
 
 Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [MIP-1](https://agora.moss.land/proposals/6a85129f8be190cf5d2ebcc1)) covering rigid-body contact, robot manipulation, rack cable insertion, wafer transfer, automotive fixture fit, and building simulations.
 
-**[Report 03 · What changes the verdict?](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/)** Go2 recovered from two more starting poses with Hip39. Which controller recovered faster when both succeeded? Select a bar to replay the landing in 3D, then compare G1 foot support and FR3 insertion loads.
+**[Report 04 · Still upright. Did it get through?](https://mosslandopendevs.github.io/physical-sim-lab/reports/04/?lang=en)** *(latest as of 2026-12-23)* — Across 17 simulated courses, a G1 robot walked without a terrain map. On 9 cm steps, the right shin link touched the edge 124 ms before the fall; on 12 cm steps, it avoided the fall threshold but never cleared the course.
 
-[Explore experiments](https://mosslandopendevs.github.io/physical-sim-lab/explore/) · [3,376 conditions (CSV)](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/index.csv) · [Source data (ZIP)](https://mosslandopendevs.github.io/physical-sim-lab/reports/03/data.zip) · [Earlier reports](https://mosslandopendevs.github.io/physical-sim-lab/reports/) · [Interactive heatmap and 3D simulation](https://mosslandopendevs.github.io/physical-sim-lab/)
+[Explore experiments](https://mosslandopendevs.github.io/physical-sim-lab/explore/) · [Compare 9 and 12 cm steps (3D)](https://mosslandopendevs.github.io/physical-sim-lab/robots/workspace/terrain.html?lang=en&a=stairs3&b=stairs4&ms=2398) · [All reports](https://mosslandopendevs.github.io/physical-sim-lab/reports/?lang=en) · [Interactive heatmap and 3D simulation](https://mosslandopendevs.github.io/physical-sim-lab/)
 
-<a href="https://mosslandopendevs.github.io/physical-sim-lab/reports/03/"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/1bd5d5f10c2547d09b7642d6cac982bb51343332/docs/report03-en.webp" alt="Report 03 with three simulation previews and paired Go2 recovery times" width="720"></a>
+<a href="https://mosslandopendevs.github.io/physical-sim-lab/reports/04/?lang=en"><img src="https://raw.githubusercontent.com/MosslandOpenDevs/physical-sim-lab/cea03eed5f67de2cced96e43232f6e94d9e5fe2e/web/public/reports/04/en.webp" alt="Report 04 preview comparing G1 9 cm and 12 cm step courses" width="720"></a>
 
 <details>
   <summary>More demos and robot challenges</summary>
@@ -141,4 +141,4 @@ If you believe you've found a security issue, **please do not open a public issu
 
 ---
 
-Authoring: **AI-assisted · human-reviewed** (the December 2026 organization profile refresh) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human review pending before publication** (the December 2026 organization profile refresh and late-December updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
