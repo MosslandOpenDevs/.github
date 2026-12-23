@@ -144,4 +144,4 @@ If you believe you've found a security issue, **please do not open a public issu
 
 ---
 
-Authoring: **AI-assisted · human review pending before publication** (the December 2026 organization profile refresh and late-December updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human-reviewed** (the December 2026 organization profile refresh and late-December updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
