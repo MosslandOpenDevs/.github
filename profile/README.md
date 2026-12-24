@@ -55,8 +55,9 @@ Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [M
 
 ### Early experiments
 
-*Exploratory projects not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) (v1.1.3, checked 2026-12-23); not official Mossland services.*
+*Exploratory projects not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) (v1.1.3, checked 2026-12-24); not official Mossland services.*
 
+- **[Kokdu](https://github.com/MosslandOpenDevs/kokdu)** — 2D character rigging tool (0.1.0 alpha) that turns layered illustrations into animated characters for web runtimes.
 - **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)** — Browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
 - **[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** — Interactive experiment with six cities: follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
 
@@ -105,6 +106,7 @@ Documentation and developer-program repositories listed separately from the serv
 
 **Historical references (not GitHub-archived)**
 
+- **[mossland-city-life-sim](https://github.com/MosslandOpenDevs/mossland-city-life-sim)** — Shelved Godot prototypes of a Mossland City life sim game, with a record of why they were dropped (not maintained; not an official Mossland service).
 - **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** — Earlier hackathon and Mossverse mini-service materials.
 - **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)** — 2021 brand identity refresh materials (for current identity, see [moss.land](https://moss.land/)).
 
