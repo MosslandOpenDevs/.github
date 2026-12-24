@@ -106,6 +106,7 @@ Documentation and developer-program repositories listed separately from the serv
 
 **Historical references (not GitHub-archived)**
 
+- **[mossland-city-life-sim](https://github.com/MosslandOpenDevs/mossland-city-life-sim)** — Shelved Godot prototypes of a Mossland City life sim game, with a record of why they were dropped (not maintained; not an official Mossland service).
 - **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** — Earlier hackathon and Mossverse mini-service materials.
 - **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)** — 2021 brand identity refresh materials (for current identity, see [moss.land](https://moss.land/)).
 
