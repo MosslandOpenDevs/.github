@@ -102,11 +102,11 @@ Documentation and developer-program repositories listed separately from the serv
 
 - **[agentic-assurance-profile](https://github.com/MosslandOpenDevs/agentic-assurance-profile)** — Assurance profile for agent-built software (used 2026-07 to 2026-12).
 - **[governance-sandbox](https://github.com/MosslandOpenDevs/governance-sandbox)** — Experimental governance checklist CLI.
+- **[mossland-city-life-sim](https://github.com/MosslandOpenDevs/mossland-city-life-sim)** — Shelved Godot prototypes of a Mossland City life sim game, with a record of why they were dropped (not maintained; not an official Mossland service).
 - **[mossverse](https://github.com/MosslandOpenDevs/mossverse)** — Legacy repository; for Mossverse maps, see [mossverse-wa-map](https://github.com/MosslandOpenDevs/mossverse-wa-map).
 
 **Historical references (not GitHub-archived)**
 
-- **[mossland-city-life-sim](https://github.com/MosslandOpenDevs/mossland-city-life-sim)** — Shelved Godot prototypes of a Mossland City life sim game, with a record of why they were dropped (not maintained; not an official Mossland service).
 - **[Hackathon](https://github.com/MosslandOpenDevs/Hackathon)** — Earlier hackathon and Mossverse mini-service materials.
 - **[Brand-Identity](https://github.com/MosslandOpenDevs/Brand-Identity)** — 2021 brand identity refresh materials (for current identity, see [moss.land](https://moss.land/)).
 
