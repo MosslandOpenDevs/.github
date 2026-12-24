@@ -55,8 +55,9 @@ Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [M
 
 ### Early experiments
 
-*Exploratory projects not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) (v1.1.3, checked 2026-12-23); not official Mossland services.*
+*Exploratory projects not listed in the [Mossland Ecosystem Registry](https://links.moss.land/ecosystem-registry.json) (v1.1.3, checked 2026-12-24); not official Mossland services.*
 
+- **[Kokdu](https://github.com/MosslandOpenDevs/kokdu)** — 2D character rigging tool (0.1.0 alpha) that turns layered illustrations into animated characters for web runtimes.
 - **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)** — Browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
 - **[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** — Interactive experiment with six cities: follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
 
@@ -144,4 +145,4 @@ If you believe you've found a security issue, **please do not open a public issu
 
 ---
 
-Authoring: **AI-assisted · human-reviewed** (the December 2026 organization profile refresh and late-December updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
+Authoring: **AI-assisted · human review pending before publication** (the December 2026 organization profile refresh and late-December updates) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
