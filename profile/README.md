@@ -59,7 +59,7 @@ Reproducible OpenUSD physics experiments (service lifecycle stage: `Lab`, per [M
 
 - **[Kokdu](https://github.com/MosslandOpenDevs/kokdu)** — 2D character rigging tool (0.1.0 alpha) that turns layered illustrations into animated characters for web runtimes.
 - **[mossland-edge-vision](https://github.com/MosslandOpenDevs/mossland-edge-vision)** — Browser-based prototype for comparing computer vision models ([demo](https://mosslandopendevs.github.io/mossland-edge-vision/)).
-- **[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** — Interactive experiment with six cities: follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).
+- **[Parallel Cities](https://github.com/MosslandOpenDevs/parallel-cities-oss)** — Interactive experiment with six cities: follow the same commuter across two versions of Seoul, or explore how a pedestrian plaza could change Shibuya ([live demo](https://mosslandopendevs.github.io/parallel-cities-oss/)).<br>  [200 cities · 267 cases](https://mosslandopendevs.github.io/parallel-cities-oss/discover.html) · [README](https://github.com/MosslandOpenDevs/parallel-cities-oss/blob/main/README.md) · [Belfast](https://mosslandopendevs.github.io/parallel-cities-oss/transfer.html?city=belfast&slot=am&late=3&limit=2) · [Medellín](https://mosslandopendevs.github.io/parallel-cities-oss/festival.html?city=medellin) · [Apia · Pago Pago](https://mosslandopendevs.github.io/parallel-cities-oss/midnight.html?city=apia&other=pagopago&minute=-540) · [Auckland](https://mosslandopendevs.github.io/parallel-cities-oss/moc-depot.html?city=auckland&date=2025-02-12&start=7&method=report&margin=0)
 
 ---
 
